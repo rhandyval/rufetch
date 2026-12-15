@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="RufEtch: bootable USB drives, made on a Mac">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .title { font-size: 92px; font-weight: 700; letter-spacing: -1.5px; fill: #0B2A5E; }
+  .tag { font-size: 34px; font-weight: 600; fill: #1F63D6; opacity: 0; animation: tag 9s ease-in-out infinite both; }
+  .t1 { opacity: 1; animation-delay: 0s; } .t2 { animation-delay: 3s; } .t3 { animation-delay: 6s; }
+  .meta { font-size: 21px; font-weight: 500; fill: #5B6B82; }
+  .sky, .royal { animation: stream 0.9s cubic-bezier(.2,.8,.2,1) both; }
+  .sky { animation-delay: 0.55s; } .royal { animation-delay: 0.25s; }
+  .base { animation: rise 0.6s ease-out both; }
+  .bar { transform-box: fill-box; transform-origin: left center; animation: flash 3s linear infinite; }
+  @keyframes stream { from { transform: translate(-90px, -60px); opacity: 0; } to { transform: none; opacity: 1; } }
+  @keyframes rise { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+  @keyframes tag { 0% { opacity: 0; transform: translateY(14px); } 4%, 30% { opacity: 1; transform: none; }
+                   34%, 100% { opacity: 0; transform: translateY(-14px); } }
+  @keyframes flash { 0% { transform: scaleX(0); } 85%, 100% { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><clipPath id="tile"><rect x="96" y="72" width="216" height="216" rx="48"/></clipPath>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.22"/></filter></defs>
+<rect x="0.5" y="0.5" width="1279" height="359" rx="28" fill="#F4F7FC" stroke="#DCE4F0"/>
+<rect x="96" y="72" width="216" height="216" rx="48" fill="#FFFFFF" filter="url(#shadow)"/>
+<g clip-path="url(#tile)">
+    <path class="sky" fill="#56A8EA" d="M164.86 133.03L151.91 151.86C151.51 152.46 151.66 153.27 152.25 153.68C152.47 153.83 152.73 153.91 152.99 153.91L195.01 153.91C199.82 153.91 204.32 151.54 207.05 147.57L229.99 114.20C230.40 113.61 230.25 112.80 229.66 112.39C229.44 112.24 229.18 112.16 228.92 112.16L186.90 112.16C182.09 112.16 177.58 114.53 174.86 118.49Z"/>
+    <path class="royal" fill="#1F63D6" d="M193.56 182.61L180.62 201.44C180.21 202.03 180.36 202.85 180.95 203.25C181.17 203.40 181.43 203.48 181.69 203.48L223.71 203.48C228.52 203.48 233.03 201.11 235.75 197.15L258.69 163.78C259.10 163.19 258.95 162.37 258.36 161.96C258.14 161.82 257.88 161.74 257.62 161.74L215.60 161.74C210.79 161.74 206.29 164.10 203.56 168.07Z"/>
+    <path class="base" fill="#0B2A5E" d="M138.77 232.19L130.78 245.88C130.42 246.50 130.63 247.30 131.25 247.66C131.45 247.78 131.68 247.84 131.91 247.84L253.21 247.84C257.47 247.84 261.42 245.57 263.57 241.89L277.22 218.49C277.58 217.87 277.37 217.07 276.75 216.71C276.55 216.59 276.32 216.53 276.09 216.53L154.79 216.53C150.53 216.53 146.58 218.80 144.43 222.48Z"/>
+</g>
+<text class="title" x="366" y="170">RufEtch</text>
+  <text class="tag t1" x="372" y="236">Windows 11 installer USB. On a Mac.</text>
+  <text class="tag t2" x="372" y="236">Linux live USB, with persistence.</text>
+  <text class="tag t3" x="372" y="236">Any disk image. Verified.</text>
+<rect x="372" y="262" width="440" height="6" rx="3" fill="#DCE4F0"/>
+<rect class="bar" x="372" y="262" width="440" height="6" rx="3" fill="#1F63D6"/>
+<text class="meta" x="372" y="316">macOS 13+  ·  Apple Silicon &amp; Intel  ·  Free and open source</text>
+</svg>

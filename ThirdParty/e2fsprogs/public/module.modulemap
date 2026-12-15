@@ -1,0 +1,4 @@
+module CE2fs {
+    header "CE2fs.h"
+    export *
+}

@@ -1,0 +1,15 @@
+.build/
+dist/
+*.xcodeproj
+.DS_Store
+.swiftpm/
+# Signing material and secrets never belong in the repository.
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+.env
